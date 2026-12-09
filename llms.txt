@@ -2,7 +2,7 @@
 
 > AALVINAI Technologies is a software company based in Tamil Nadu, India. It builds, deploys and supports 30 business software products in-house — ERP for colleges and schools, finance and lending, billing, POS, pharmacy, inventory, procurement, construction, transport, CRM, HR, documents, helpdesk, BI, healthcare, events and e-commerce — and takes on custom web, mobile and AI development.
 
-Every product shares one architecture and can run on its own or alongside the others. Contact: hello@aalvinai.in · +91 94926 33000 · Tamil Nadu, India.
+Every product shares one architecture and can run on its own or alongside the others. Contact: aalvinaitechnologies@gmail.com · +91 94926 33000 · Tamil Nadu, India.
 
 ## Products
 

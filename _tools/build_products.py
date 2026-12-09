@@ -399,7 +399,7 @@ ORG = {
     "name": "AALVINAI Technologies",
     "url": SITE + "/",
     "logo": SITE + "/logo-mark-512.png",
-    "email": "hello@aalvinai.in",
+    "email": "aalvinaitechnologies@gmail.com",
     "telephone": "+91-94926-33000",
     "address": {"@type": "PostalAddress", "addressRegion": "Tamil Nadu", "addressCountry": "IN"},
 }
@@ -1023,7 +1023,7 @@ PAGE_JS = r"""
         }
       })
       .catch(function () {
-        setStatus('Network error — please try again or email hello@aalvinai.in directly.', 'err');
+        setStatus('Network error — please try again or email aalvinaitechnologies@gmail.com directly.', 'err');
       })
       .finally(function () {
         button.disabled = false;
@@ -1217,7 +1217,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
         </div>
         <p class="footer-desc">Delivering intelligent AI, enterprise and financial technology solutions for forward-thinking businesses worldwide.</p>
         <div class="footer-social">
-          <a href="mailto:hello@aalvinai.in" aria-label="Email">
+          <a href="mailto:aalvinaitechnologies@gmail.com" aria-label="Email">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
             <span>Email</span>
           </a>
@@ -1241,8 +1241,8 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
       </div>
       <div class="footer-col">
         <p class="footer-col-h">Contact</p>
-        <a href="mailto:hello@aalvinai.in">hello@aalvinai.in</a>
-        <a href="mailto:careers@aalvinai.in">careers@aalvinai.in</a>
+        <a href="mailto:aalvinaitechnologies@gmail.com">aalvinaitechnologies@gmail.com</a>
+        <a href="mailto:aalvinaitechnologies@gmail.com">aalvinaitechnologies@gmail.com</a>
         <a href="tel:+919492633000">+91 94926 33000</a>
         <span>Tamil Nadu, India</span>
       </div>
@@ -1267,9 +1267,8 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
     <h2 id="contactModalTitle" class="modal-title">See @@NAME@@ in action</h2>
     <p class="modal-sub">Tell us a little about your team and we’ll set up a walkthrough of @@NAME@@.</p>
     <div class="modal-body">
-      <form class="contact-form" id="contactForm" action="https://formsubmit.co/ajax/msarunsanjeev@gmail.com" method="POST">
+      <form class="contact-form" id="contactForm" action="https://formsubmit.co/ajax/aalvinaitechnologies@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="Walkthrough request: @@NAME_ATTR@@ — AALVINAI website">
-        <input type="hidden" name="_cc" value="sahithyamani074@gmail.com">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="product" value="@@NAME_ATTR@@">
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -1291,7 +1290,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
       <div class="contact-info">
         <div class="info-row">
           <span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3.5 6.5L12 13L20.5 6.5"/></svg></span>
-          <div><span class="info-label">Email</span><p class="info-value"><a href="mailto:hello@aalvinai.in">hello@aalvinai.in</a></p></div>
+          <div><span class="info-label">Email</span><p class="info-value"><a href="mailto:aalvinaitechnologies@gmail.com">aalvinaitechnologies@gmail.com</a></p></div>
         </div>
         <div class="info-row">
           <span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 10.5C7.8 13.2 9.8 15.2 12.5 16.5L14.5 14.5C14.8 14.2 15.2 14.1 15.6 14.2C16.8 14.6 18.1 14.8 19.5 14.8C20.1 14.8 20.5 15.2 20.5 15.8V19.5C20.5 20.1 20.1 20.5 19.5 20.5C10.9 20.5 3.5 13.1 3.5 4.5C3.5 3.9 3.9 3.5 4.5 3.5H8.2C8.8 3.5 9.2 3.9 9.2 4.5C9.2 5.9 9.4 7.2 9.8 8.4C9.9 8.8 9.8 9.2 9.5 9.5L7.5 11.5"/></svg></span>
@@ -1339,8 +1338,8 @@ def faq_items(p):
              esc(name), join_list('<a href="../%s/">%s</a>' % (r["slug"], esc(r["name"])) for r in rel))),
         ("Is %s available on mobile?" % name, mobile, None),
         ("How can I see a demo of %s?" % name,
-         "Request a walkthrough from this page, email hello@aalvinai.in or call +91 94926 33000, and we’ll take you through %s for your use case." % name,
-         'Request a walkthrough from this page, email <a href="mailto:hello@aalvinai.in">hello@aalvinai.in</a> or call <a href="tel:+919492633000">+91 94926 33000</a>, and we’ll take you through %s for your use case.' % esc(name)),
+         "Request a walkthrough from this page, email aalvinaitechnologies@gmail.com or call +91 94926 33000, and we’ll take you through %s for your use case." % name,
+         'Request a walkthrough from this page, email <a href="mailto:aalvinaitechnologies@gmail.com">aalvinaitechnologies@gmail.com</a> or call <a href="tel:+919492633000">+91 94926 33000</a>, and we’ll take you through %s for your use case.' % esc(name)),
     ]
 
 
@@ -1534,7 +1533,7 @@ def build_llms(items):
         "events and e-commerce — and takes on custom web, mobile and AI development." % len(items),
         "",
         "Every product shares one architecture and can run on its own or alongside the others. "
-        "Contact: hello@aalvinai.in · +91 94926 33000 · Tamil Nadu, India.",
+        "Contact: aalvinaitechnologies@gmail.com · +91 94926 33000 · Tamil Nadu, India.",
         "",
         "## Products",
         "",

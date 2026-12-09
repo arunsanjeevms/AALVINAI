@@ -4,7 +4,7 @@
 
 AALVINAI Technologies builds intelligent AI, ERP, CRM and FinTech systems engineered with determination, precision and purpose.
 
-🌐 Live at **[aalvinai.in](https://aalvinai.in)** (GitHub Pages, custom domain via `CNAME`) · ✉️ [hello@aalvinai.in](mailto:hello@aalvinai.in)
+🌐 Live at **[aalvinai.in](https://aalvinai.in)** (GitHub Pages, custom domain via `CNAME`) · ✉️ [aalvinaitechnologies@gmail.com](mailto:aalvinaitechnologies@gmail.com)
 
 ---
 
